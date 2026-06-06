@@ -1,0 +1,154 @@
+.profile-page { display: flex; flex-direction: column; gap: 24px; }
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.profile-avatar-large {
+  width: 72px;
+  height: 72px;
+  min-width: 72px;
+  background: linear-gradient(135deg, var(--accent), #9c63ff);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: white;
+  box-shadow: 0 8px 24px var(--accent-glow);
+}
+
+.profile-header h1 { font-size: 1.4rem; letter-spacing: -0.02em; }
+.profile-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+
+.profile-completion {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+.completion-ring { flex-shrink: 0; }
+
+/* Tabs */
+.profile-tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 4px;
+  width: fit-content;
+}
+.tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: 9px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+  background: none;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.tab-btn:hover { color: var(--text); background: var(--bg-3); }
+.tab-btn.active { background: var(--accent); color: white; box-shadow: 0 2px 10px var(--accent-glow); }
+
+/* Form */
+.profile-form { display: flex; flex-direction: column; gap: 20px; }
+.profile-form h3 { font-size: 1rem; color: var(--text); margin-bottom: 4px; }
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.quick-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+.quick-skill {
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: 0.8rem;
+  border: 1px solid var(--border);
+  background: var(--bg-3);
+  color: var(--text-2);
+  cursor: pointer;
+  transition: all var(--transition);
+  font-family: 'DM Sans', sans-serif;
+}
+.quick-skill:hover { border-color: var(--border-2); color: var(--text); }
+.quick-skill.active { background: var(--accent-glow); color: var(--accent-2); border-color: rgba(108,99,255,0.4); }
+
+.skill-tag-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.skill-tag-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--accent-glow);
+  color: var(--accent-2);
+  border: 1px solid rgba(108,99,255,0.3);
+  padding: 4px 10px;
+  border-radius: 100px;
+  font-size: 0.8rem;
+}
+.skill-tag-item button {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.profile-completion-checklist {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  background: var(--bg-3);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.check-item {
+  font-size: 0.8rem;
+  color: var(--text-3);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.check-item.done { color: var(--green); }
+
+/* Resume tips */
+.tips-list-cards { display: flex; flex-direction: column; gap: 12px; }
+.tip-card { display: flex; flex-direction: column; gap: 10px; }
+.tip-card.priority-high { border-left: 3px solid var(--red); }
+.tip-card.priority-medium { border-left: 3px solid var(--yellow); }
+.tip-card.priority-low { border-left: 3px solid var(--green); }
+
+.tip-header { display: flex; align-items: center; gap: 10px; }
+.tip-header h4 { font-size: 0.9rem; color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 600; }
+.tip-card p { font-size: 0.875rem; color: var(--text-2); line-height: 1.6; }
+
+@media (max-width: 768px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .profile-header { flex-wrap: wrap; }
+  .profile-completion { margin-left: 0; }
+}
